@@ -1,0 +1,54 @@
+h1{
+    color:aqua;
+    text-align: center;
+
+}
+.exclusive{
+    color:chartreuse;
+    text-align; justify;
+}
+body {
+  background-color: #000;
+  color: #fff; 
+}
+.imagen-centrada {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+/* 1. Configuración del Fondo Fijo */
+.lienzo-fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1; /* Envía la capa al fondo, detrás de todo */
+  
+  /* Degradado radial + Imagen de fondo */
+  background: 
+    radial-gradient(circle, rgba(0,0,0,0) 20%, #000000 90%), 
+    url('https://res.cloudinary.com/da77ibnzb/image/upload/v1778792455/e37a570c-dbe2-45cd-8668-54c3673768a4.png');
+    
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 2. Estilos para que el texto sea legible sobre el fondo */
+body {
+  margin: 0;
+  background-color: #000000; /* Asegura fondo negro si la imagen tarda en cargar */
+  color: #ffffff; /* Texto blanco obligatorio para el contraste */
+  font-family: sans-serif;
+}
+
+.contenido-web {
+  position: relative;
+  z-index: 1; /* Asegura que el contenido flote sobre el fondo */
+  padding: 40px;
+  max-width: 800px;
+  margin: 0 auto; /* Centra el bloque de texto en la pantalla */
+}
+
